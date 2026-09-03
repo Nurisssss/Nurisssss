@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Nurislam 👋
 
-<!--
-**Nurisssss/Nurisssss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer focusing on competitive programming, algorithms, ml, and full-stack web development.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** C++, Python, JavaScript, TypeScript, SQL
+- **Web & Frameworks:** Angular, Django REST Framework, HTML5/CSS3
+- **Databases & Networking:** PostgreSQL, VLANs, OSPF
+- **Tools:** Git, GitHub, Linux, Visual Studio Code
+
+### 📌 Current Focus
+
+- 🎯 Solving algorithmic problems & participating in competitive programming contests
+- 🌐 Building scalable full-stack web applications with Django REST & Angular
+- 💻 Deepening knowledge in computer networking and database systems
+- 
+
+---
+
+### 📫 Let's Connect
+
+- **GitHub:** [@Nurisssss](https://github.com/Nurisssss)
+- **LinkedIn:** (https://www.linkedin.com/in/nuriss)
+- **Codeforces:** (https://codeforces.com/profile/Nuris)
