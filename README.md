@@ -1,25 +1,25 @@
 # Hi there, I'm Nurislam 👋
 
-I'm a developer focusing on competitive programming, algorithms, ml, and full-stack web development.
+I'm a student at KBTU specializing in **Machine Learning and Statistical Data Analysis**, backed by a strong foundation in competitive programming and full-stack software engineering. I focus on optimizing complex algorithms and building robust backend systems to deploy data-driven applications.
 
 ### 🛠️ Tech Stack & Tools
 
-- **Languages:** C++, Python, JavaScript, TypeScript, SQL
-- **Web & Frameworks:** Angular, Django REST Framework, HTML5/CSS3
-- **Databases & Networking:** PostgreSQL, VLANs, OSPF
-- **Tools:** Git, GitHub, Linux, Visual Studio Code
+- **Data & Machine Learning:** Python, Pandas, NumPy, Scikit-learn, Statistical Analysis
+- **Algorithms & Core Systems:** C++, Advanced Data Structures, Competitive Programming
+- **Web & Backend:** Django REST Framework, Angular, PostgreSQL, SQL, JavaScript, TypeScript
+- **Tools & Infrastructure:** Git, GitHub, Linux, Network Systems (VLANs, OSPF), VS Code
 
 ### 📌 Current Focus
 
-- 🎯 Solving algorithmic problems & participating in competitive programming contests
-- 🌐 Building scalable full-stack web applications with Django REST & Angular
-- 💻 Deepening knowledge in computer networking and database systems
-- 
+- 🤖 Building end-to-end Machine Learning models and data pipelines
+- 🎯 Solving complex algorithmic challenges & competing on Codeforces
+- 🌐 Engineering scalable APIs with Django REST Framework & Angular
+- 💻 Deepening knowledge in statistical inference and model optimization
 
 ---
 
 ### 📫 Let's Connect
 
 - **GitHub:** [@Nurisssss](https://github.com/Nurisssss)
-- **LinkedIn:** (https://www.linkedin.com/in/nuriss)
-- **Codeforces:** (https://codeforces.com/profile/Nuris)
+- **LinkedIn:** [Nurislam Syrgabayev](https://www.linkedin.com/in/nuriss/)
+- **Codeforces:** [Nuris](https://codeforces.com/profile/Nuris)
