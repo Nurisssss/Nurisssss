@@ -23,3 +23,4 @@ I'm a student at KBTU specializing in **Machine Learning and Statistical Data An
 - **GitHub:** [@Nurisssss](https://github.com/Nurisssss)
 - **LinkedIn:** [Nurislam Syrgabayev](https://www.linkedin.com/in/nuriss/)
 - **Codeforces:** [Nuris](https://codeforces.com/profile/Nuris)
+- **Telegram:** [Nurislam Syrgabayev](https://t.me/NurislamSyrgabayev)
